@@ -1,0 +1,689 @@
+{
+  "meta": {
+    "title": "The Ghost Festival Scroll / 中元上河图",
+    "section": "Section 2: The Rainbow Bridge (虹桥)",
+    "hoursUsed": ["chen", "si", "wu", "wei", "shen", "you", "xu", "hai"],
+    "cueRules": [
+      "Rain fell for the whole of the Wei hour and at no other time. A figure painted in Wei has rain gear or is under cover; no other figure does.",
+      "From Shen onward the ground is mud. Every figure painted at Shen or later has mud on hem, knees or feet; no earlier figure has.",
+      "Lamps are lit at You. Every figure painted at You or later has a lit lantern or candle in the scene; no earlier figure has.",
+      "The effigy procession, the grain barge and the temple fire each appear more than once and act as clocks. A document is always needed to turn a sighting into an hour."
+    ],
+    "notes": [
+      "The scroll reads right to left. x = 0 is the right-hand edge.",
+      "The crowd at the bridge rail in the Wu hour belongs to the cast of other sections in the full game. In this slice it is inked as silhouettes and cannot be inspected.",
+      "The slice stands alone: every answer is reachable from the 40 figures, 3 lamp-only figures, the objects and the document box."
+    ]
+  },
+  "zones": [
+    { "id": "east_landing", "name": "East landing and willow", "xFrom": 0, "xTo": 20, "description": "Ferry landing, towpath, a single old willow, the east mooring. The river runs along the lower edge of the whole section." },
+    { "id": "east_bridgehead", "name": "East bridgehead", "xFrom": 20, "xTo": 35, "description": "Sun's wine shop with its awning and banner, and a strip of riverbank below it." },
+    { "id": "bridge", "name": "The Rainbow Bridge", "xFrom": 35, "xTo": 60, "description": "A single timber arch. Stone footings at each pier. The bow of a boat passing upstream points left." },
+    { "id": "west_bridgehead", "name": "West bridgehead", "xFrom": 60, "xTo": 80, "description": "The constable's post, the pawnshop with its open counter and awning, a talisman stall." },
+    { "id": "west_landing", "name": "West landing", "xFrom": 80, "xTo": 95, "description": "Stone steps down into the river and a lantern-maker's stall." },
+    { "id": "temple_steps", "name": "Temple steps", "xFrom": 95, "xTo": 100, "description": "A flight of steps above the landing, where the effigy is burned. Anyone facing the fire has their back to the river." }
+  ],
+  "vocab": {
+    "wants": [
+      { "id": "w_sell_charcoal", "text": "to sell two baskets of charcoal before the festival fires" },
+      { "id": "w_firecrackers", "text": "to set off his firecrackers without being caught" },
+      { "id": "w_keep_son_safe", "text": "to keep her son away from the river" },
+      { "id": "w_deliver_rice", "text": "to get the rice upriver before the debt falls due" },
+      { "id": "w_free_wine", "text": "to be called a hero and drink for nothing" },
+      { "id": "w_quiet_conscience", "text": "to float the yearly lantern and be left in peace" },
+      { "id": "w_keep_place", "text": "to get through the day without the master's temper" },
+      { "id": "w_pray_daughter", "text": "to keep the night vigil for a drowned daughter" },
+      { "id": "w_stand_post", "text": "to stand the post and be relieved at dusk" },
+      { "id": "w_burn_on_time", "text": "to bring the effigy to the fire at the proper hour" },
+      { "id": "w_pennant_duty", "text": "to do forty years' duty one more day" },
+      { "id": "w_sell_fear", "text": "to have the town afraid enough to buy" },
+      { "id": "w_leave_river", "text": "to leave the river at last" },
+      { "id": "w_redeem_pledge", "text": "to redeem a pledge before it is forfeit" },
+      { "id": "w_rob_pawnshop", "text": "to get at the pawnshop's strongbox" },
+      { "id": "w_take_substitute", "text": "to pull a living soul under in exchange" },
+      { "id": "w_find_work", "text": "to find a day's hire" }
+    ],
+    "fates": [
+      { "id": "f_alive", "text": "alive at the end of the day" },
+      { "id": "f_alive_unsuspected", "text": "alive, and never suspected" },
+      { "id": "f_alive_suspected", "text": "alive, but named at the yamen" },
+      { "id": "f_drowned_pushed", "text": "drowned at the west landing, pushed by a living hand" },
+      { "id": "f_drowned_ghost", "text": "drowned at the west landing, taken by the dead" },
+      { "id": "f_drowned_accident", "text": "drowned at the west landing by mischance" },
+      { "id": "f_drowned_long_ago", "text": "drowned three years ago, and still in the river" }
+    ]
+  },
+  "persons": [
+    {
+      "id": "P_niu", "name": { "zh": "牛大", "pinyin": "Niu Da", "gloss": "Niu the Eldest" },
+      "trade": "charcoal seller", "tier": "minor", "want": "w_sell_charcoal", "fate": "f_alive",
+      "slipProse": "Niu Da came in by the East Gate at Chen with two baskets and one donkey. A firecracker he never saw sent the donkey up on its hind legs, and he spent the rest of his life telling people a drowned girl had seized its leg. He sold the charcoal by afternoon and gave thirty cash of it to a Daoist for a strip of paper."
+    },
+    {
+      "id": "P_shuan", "name": { "zh": "拴子", "pinyin": "Shuanzi", "gloss": "Little Tether" },
+      "trade": "wine-seller's son, eight years old", "tier": "principal", "want": "w_firecrackers", "fate": "f_alive",
+      "slipProse": "His mother named him Tether and hung a silver lock on his neck so that nothing could carry him off. He lit one firecracker behind the willow to see a donkey jump, and by noon he was in the river under the bridge. Someone with cold hands and one shoe put him back on the stone. He was the only person that day who told the truth about it, and nobody listened."
+    },
+    {
+      "id": "P_sun", "name": { "zh": "孙四娘", "pinyin": "Sun Siniang", "gloss": "Fourth Lady Sun" },
+      "trade": "wine seller, widow", "tier": "secondary", "want": "w_keep_son_safe", "fate": "f_alive",
+      "slipProse": "Fourth Lady Sun kept a wine shop at the east bridgehead and one child. She spent the morning calling for him and the afternoon drying him. She gave her best jar to the man who said he had saved the boy, and never learned she had thanked the wrong one."
+    },
+    {
+      "id": "P_lu", "name": { "zh": "鲁七", "pinyin": "Lu Qi", "gloss": "Lu the Seventh" },
+      "trade": "grain-barge master", "tier": "principal", "want": "w_deliver_rice", "fate": "f_alive_suspected",
+      "slipProse": "Lu Qi owed forty strings against a cargo of rice and had one day to get it upriver. No pennant showed at the willow, so his mast was standing when he reached the bridge. He begged twenty strings more for a new mast, was refused, and shouted that the river could have the pawnbroker. By morning it had, and his was the first name given at the yamen. He had spent the whole night splicing the mast with a constable holding the lamp."
+    },
+    {
+      "id": "P_he", "name": { "zh": "何六", "pinyin": "He Liu", "gloss": "He the Sixth" },
+      "trade": "barge poleman", "tier": "minor", "want": "w_free_wine", "fate": "f_alive",
+      "slipProse": "He Liu was at the bow with his pole against the arch, facing the other way, when the boy went in at the stern. He said afterwards that he had hooked the child out like a carp. It earned him a jar of the best wine at the bridge, and he was asleep under the awning before the fire was lit."
+    },
+    {
+      "id": "P_jia", "name": { "zh": "贾守仁", "pinyin": "Jia Shouren", "gloss": "Jia Keeps-Benevolence" },
+      "trade": "pawnbroker", "tier": "principal", "want": "w_quiet_conscience", "fate": "f_drowned_pushed",
+      "slipProse": "Three years ago, on this night, Jia Shouren took a silver hairpin into his shop with no ticket and no pledger's name, and a girl went into the river. Every Zhongyuan since he bought one lotus lantern and set it on the water where she drowned. This year the hairpin's three years ran out and it went on the forfeit tray. He was kneeling on the bottom step with his lantern when the pole struck him between the shoulders. He walked home an hour later. He did not know."
+    },
+    {
+      "id": "P_wen", "name": { "zh": "文小乙", "pinyin": "Wen Xiaoyi", "gloss": "Wen the Younger" },
+      "trade": "pawnshop clerk", "tier": "secondary", "want": "w_keep_place", "fate": "f_alive",
+      "slipProse": "Wen Xiaoyi hung the forfeit board at Chen because it was the master's rule, and laid out the tray. When the tray went flying he picked every pledge out of the mud but one. At the first drum of Hai he saw his master walk in soaked and silent, and swore to it at the yamen. Everything he said was true."
+    },
+    {
+      "id": "P_liu", "name": { "zh": "柳氏", "pinyin": "Liu-shi", "gloss": "Widow Liu" },
+      "trade": "lantern maker, widow", "tier": "principal", "want": "w_pray_daughter", "fate": "f_alive_unsuspected",
+      "slipProse": "Widow Liu made lotus lanterns at the west landing and kept one red shoe in her basket. She meant to do what she did every year: sell her lanterns and keep the vigil. Then the rain drove her under the pawnshop awning and her daughter's hairpin fell at her feet. At dusk she sold Jia his lantern as always. When the fire was lit and every back was turned, she pushed him in with the lantern pole, stood in the water until it was over, set the shoe on the step, and went up to pray. The town blamed her daughter."
+    },
+    {
+      "id": "P_hu", "name": { "zh": "胡三", "pinyin": "Hu San", "gloss": "Hu the Third" },
+      "trade": "constable of the bridge post", "tier": "secondary", "want": "w_stand_post", "fate": "f_alive",
+      "slipProse": "Hu San pushed the crowd back from the rail at noon and broke up a quarrel in the rain. At You he was ordered across the river to sit on a damaged rice barge until dawn. He said himself that nobody was watching his bridgehead. He was right, and it is the reason he could swear to where the barge master spent the night."
+    },
+    {
+      "id": "P_hui", "name": { "zh": "慧明", "pinyin": "Huiming", "gloss": "Bright Wisdom" },
+      "trade": "monk", "tier": "secondary", "want": "w_burn_on_time", "fate": "f_alive",
+      "slipProse": "Huiming walked the Great Lord from the East Gate to the temple steps and lit him at Xu, as posted. The procession was on the crest of the bridge when the barge struck, which is why the rail was so crowded. He prayed for all who died by water with his back to the landing, and wrote one name in the vigil list."
+    },
+    {
+      "id": "P_zhou", "name": { "zh": "周老渡", "pinyin": "Zhou Laodu", "gloss": "Old Ferry Zhou" },
+      "trade": "ferryman, keeper of the pennant", "tier": "minor", "want": "w_pennant_duty", "fate": "f_alive",
+      "slipProse": "For forty years Old Zhou showed the red pennant to every masted boat so it would lower its mast at the willow. He put it down once, to help a man pick charcoal off his towpath. That was the moment the grain barge came by."
+    },
+    {
+      "id": "P_ge", "name": { "zh": "葛道人", "pinyin": "Ge Daoren", "gloss": "Master Ge the Daoist" },
+      "trade": "talisman seller", "tier": "secondary", "want": "w_sell_fear", "fate": "f_alive",
+      "slipProse": "Master Ge sold paper against the drowned girl. A spooked donkey and a child in the river were the best trade he had seen in years, and he sold eleven talismans at the fire. At dawn he found the shoe and told the town what it meant. He was at the fire counting cash when it happened. He never touched anyone; he only made sure the story was ready."
+    },
+    {
+      "id": "P_man", "name": { "zh": "柳小满", "pinyin": "Liu Xiaoman", "gloss": "Little Fullness" },
+      "trade": "lantern-maker's daughter, fifteen when she drowned", "tier": "ghost", "want": "w_leave_river", "fate": "f_drowned_long_ago",
+      "slipProse": "The dead who drown must wait in the water until another drowns in their place. On the one day the gates stood open a child fell into her hands, and she lifted him back onto the stone. That night she held her mother's cape with both hands and pulled, and was not strong enough. She did not take the boy and she did not take the pawnbroker. Whether that mercy was counted, the scroll does not show."
+    }
+  ],
+  "figures": [
+    {
+      "id": "F01", "person": "P_niu", "hour": "chen", "zone": "east_landing", "x": 9, "plane": "bank",
+      "look": { "head": "rag tied over a topknot", "garment": "short hemp jacket, bare calves", "prop": "donkey with two charcoal baskets", "build": "stocky, forearms black with soot" },
+      "cues": { "mud": false, "rain": null, "lantern": "none" },
+      "seen": "The donkey is up on its hind legs at the top of the bank. Both baskets are heaped full and starting to tip. By the hind hooves lie scraps of scorched red paper.",
+      "heard": "Whoa! What's got hold of you? What's in that water?"
+    },
+    {
+      "id": "F02", "person": "P_niu", "hour": "si", "zone": "east_landing", "x": 12, "plane": "bank",
+      "look": { "head": "rag tied over a topknot", "garment": "short hemp jacket, bare calves", "prop": "donkey with two charcoal baskets", "build": "stocky, forearms black with soot" },
+      "cues": { "mud": false, "rain": null, "lantern": "none" },
+      "seen": "On his knees on the towpath, refilling a basket lump by lump. Charcoal is strewn right across the path. The donkey stands tethered to the willow.",
+      "heard": "Every lump, Uncle Zhou, every lump. That's two days' burning."
+    },
+    {
+      "id": "F03", "person": "P_niu", "hour": "shen", "zone": "west_bridgehead", "x": 70, "plane": "bank",
+      "look": { "head": "rag tied over a topknot", "garment": "short hemp jacket, bare calves", "prop": "donkey with two charcoal baskets", "build": "stocky, forearms black with soot" },
+      "cues": { "mud": true, "rain": null, "lantern": "none" },
+      "seen": "Both baskets are empty. He is counting coins into another man's palm. His calves are splashed with mud.",
+      "heard": "It was her. The girl off the landing. Give me the strong one."
+    },
+    {
+      "id": "F04", "person": "P_shuan", "hour": "chen", "zone": "east_landing", "x": 6, "plane": "bank",
+      "look": { "head": "two tufts of hair", "garment": "red bib apron", "prop": "silver lock on a neck-ring", "build": "small child" },
+      "cues": { "mud": false, "rain": null, "lantern": "none" },
+      "seen": "Crouched behind the willow with a hand over his mouth. In the other hand a glowing incense stick and a string of firecrackers. The string has a gap where one has been pulled off.",
+      "heard": "Did you see it jump!"
+    },
+    {
+      "id": "F05", "person": "P_shuan", "hour": "wu", "zone": "bridge", "x": 47, "plane": "river",
+      "look": { "head": "two tufts of hair", "garment": "red bib apron", "prop": "silver lock on a neck-ring", "build": "small child" },
+      "cues": { "mud": false, "rain": null, "lantern": "none" },
+      "seen": "Sitting on the stone footing of the pier, by the stern of the wedged barge. Soaked through, hair plastered flat. He is not crying. He is looking down at the water.",
+      "heard": "Her hands were cold."
+    },
+    {
+      "id": "F06", "person": "P_shuan", "hour": "wei", "zone": "east_bridgehead", "x": 28, "plane": "indoors",
+      "look": { "head": "two tufts of hair", "garment": "red bib apron", "prop": "silver lock on a neck-ring", "build": "small child" },
+      "cues": { "mud": false, "rain": "indoors", "lantern": "none" },
+      "seen": "Wrapped in a quilt beside the wine-warming stove. Rain streams off the awning outside.",
+      "heard": "It wasn't the boat man. It was a big sister."
+    },
+    {
+      "id": "F07", "person": "P_shuan", "hour": "xu", "zone": "east_bridgehead", "x": 25, "plane": "bank",
+      "look": { "head": "two tufts of hair", "garment": "red bib apron", "prop": "silver lock on a neck-ring", "build": "small child" },
+      "cues": { "mud": true, "rain": null, "lantern": "lit" },
+      "seen": "At the water's edge below the wine shop, muddy to the shins, pushing a lit lotus lantern out onto the river. Across the water, far off, a fire is burning on the temple steps.",
+      "heard": "This one is for the sister with one shoe."
+    },
+    {
+      "id": "F08", "person": "P_sun", "hour": "si", "zone": "east_bridgehead", "x": 30, "plane": "bank",
+      "look": { "head": "bun with a wooden comb", "garment": "apron, sleeves tied back", "prop": "wine ladle", "build": "broad-shouldered woman" },
+      "cues": { "mud": false, "rain": null, "lantern": "none" },
+      "seen": "At the shop front with the ladle stopped halfway to a bowl, looking up and down the bank.",
+      "heard": "Shuanzi! Where has that child gone? I tied that lock on him for a reason."
+    },
+    {
+      "id": "F09", "person": "P_sun", "hour": "wei", "zone": "east_bridgehead", "x": 29, "plane": "indoors",
+      "look": { "head": "bun with a wooden comb", "garment": "apron, sleeves tied back", "prop": "drying cloth", "build": "broad-shouldered woman" },
+      "cues": { "mud": false, "rain": "indoors", "lantern": "none" },
+      "seen": "Rubbing a child's hair dry, hard, by the stove.",
+      "heard": "Sisters! You'll say anything. The pole-man fished you out, and I shall thank him for it."
+    },
+    {
+      "id": "F10", "person": "P_sun", "hour": "shen", "zone": "east_bridgehead", "x": 24, "plane": "bank",
+      "look": { "head": "bun with a wooden comb", "garment": "apron, sleeves tied back", "prop": "sealed wine jar marked 孙", "build": "broad-shouldered woman" },
+      "cues": { "mud": true, "rain": null, "lantern": "none" },
+      "seen": "Holding out a sealed jar with both hands. Her hem is dark with mud.",
+      "heard": "Our best jar. A son's life is cheap at that."
+    },
+    {
+      "id": "F11", "person": "P_sun", "hour": "xu", "zone": "east_bridgehead", "x": 26, "plane": "bank",
+      "look": { "head": "bun with a wooden comb", "garment": "apron, sleeves tied back", "prop": "hand lantern", "build": "broad-shouldered woman" },
+      "cues": { "mud": true, "rain": null, "lantern": "lit" },
+      "seen": "One fist closed on a child's collar, a lit lantern in the other hand.",
+      "heard": "Not one step nearer that water."
+    },
+    {
+      "id": "F12", "person": "P_lu", "hour": "si", "zone": "east_landing", "x": 16, "plane": "river",
+      "look": { "head": "wide straw hat", "garment": "long dark coat tucked into the belt", "prop": "tiller", "build": "tall, bearded" },
+      "cues": { "mud": false, "rain": null, "lantern": "none" },
+      "seen": "At the tiller of a grain barge coming up past the willow, one hand cupped to his mouth, looking at the bank.",
+      "heard": "Where's the pennant? Is the bridge clear or not?"
+    },
+    {
+      "id": "F13", "person": "P_lu", "hour": "wu", "zone": "bridge", "x": 45, "plane": "river",
+      "look": { "head": "wide straw hat", "garment": "long dark coat tucked into the belt", "prop": "none", "build": "tall, bearded" },
+      "cues": { "mud": false, "rain": null, "lantern": "none" },
+      "seen": "On the cabin roof of the barge with both arms thrown up. Above him the masthead is splintering against the underside of the arch.",
+      "heard": "Down! Get it down!"
+    },
+    {
+      "id": "F14", "person": "P_lu", "hour": "wei", "zone": "west_bridgehead", "x": 66, "plane": "bank",
+      "look": { "head": "wide straw hat", "garment": "long dark coat tucked into the belt", "prop": "none", "build": "tall, bearded" },
+      "cues": { "mud": false, "rain": "hat", "lantern": "none" },
+      "seen": "At the open counter of the pawnshop in pouring rain, water sheeting off his hat brim. His arm has just swept across the counter. A tray of small pledges is in the air.",
+      "heard": "Twenty strings for a mast, or the rice rots and you get nothing! The river take you, Jia!"
+    },
+    {
+      "id": "F15", "person": "P_lu", "hour": "xu", "zone": "east_landing", "x": 15, "plane": "river",
+      "look": { "head": "wide straw hat", "garment": "long dark coat tucked into the belt", "prop": "splicing cord and mallet", "build": "tall, bearded" },
+      "cues": { "mud": true, "rain": null, "lantern": "lit" },
+      "seen": "Sitting on the deck of the moored barge, binding a splice round the broken mast by lantern light. Far away across the river a fire is burning on the temple steps.",
+      "heard": "Hold the light closer. He wants his forty strings tomorrow. I'll be at this all night."
+    },
+    {
+      "id": "F16", "person": "P_he", "hour": "wu", "zone": "bridge", "x": 41, "plane": "river",
+      "look": { "head": "sweat-band", "garment": "open vest and waistcloth", "prop": "long boat pole with an iron hook", "build": "young, bare-armed" },
+      "cues": { "mud": false, "rain": null, "lantern": "none" },
+      "seen": "At the bow of the barge, the pole braced against the arch, his whole weight on it. His back is to the stern.",
+      "heard": "She's wedged! Push! Push!"
+    },
+    {
+      "id": "F17", "person": "P_he", "hour": "shen", "zone": "east_bridgehead", "x": 23, "plane": "bank",
+      "look": { "head": "sweat-band", "garment": "open vest and waistcloth", "prop": "none", "build": "young, bare-armed" },
+      "cues": { "mud": true, "rain": null, "lantern": "none" },
+      "seen": "Chest out, one hand already on the jar a woman is offering him. Mud to the ankles.",
+      "heard": "One sweep of the hook, madam, and up he came like a carp."
+    },
+    {
+      "id": "F18", "person": "P_he", "hour": "xu", "zone": "east_bridgehead", "x": 31, "plane": "bank",
+      "look": { "head": "a borrowed straw hat laid over the face", "garment": "open vest and waistcloth", "prop": "none", "build": "young, bare-armed" },
+      "cues": { "mud": true, "rain": null, "lantern": "lit" },
+      "seen": "Sprawled asleep under the wine-shop awning with a hat over his face. A jar marked 孙 lies on its side, empty. The shop lantern is lit above him. Lotus lanterns are drifting past on the river.",
+      "heard": ""
+    },
+    {
+      "id": "F19", "person": "P_jia", "hour": "wu", "zone": "west_bridgehead", "x": 64, "plane": "bank",
+      "look": { "head": "black gauze cap", "garment": "long silk robe", "prop": "abacus; purse of cash-strings at the belt", "build": "plump" },
+      "cues": { "mud": false, "rain": null, "lantern": "none" },
+      "seen": "In the pawnshop doorway under the 解 sign, abacus under his arm, looking toward the bridge.",
+      "heard": "A broken mast. He'll be at my counter by afternoon."
+    },
+    {
+      "id": "F20", "person": "P_jia", "hour": "wei", "zone": "west_bridgehead", "x": 65, "plane": "indoors",
+      "look": { "head": "black gauze cap", "garment": "long silk robe", "prop": "ledger; purse of cash-strings at the belt", "build": "plump" },
+      "cues": { "mud": false, "rain": "indoors", "lantern": "none" },
+      "seen": "Behind the counter, dry, one finger pressed on an open ledger.",
+      "heard": "Forty strings you owe already. Tomorrow, Master Lu, or the rice is mine."
+    },
+    {
+      "id": "F21", "person": "P_jia", "hour": "xu", "zone": "west_landing", "x": 92, "plane": "bank",
+      "look": { "head": "black gauze cap", "garment": "long silk robe", "prop": "lotus lantern; purse of cash-strings at the belt", "build": "plump" },
+      "cues": { "mud": true, "rain": null, "lantern": "lit" },
+      "seen": "Kneeling on the bottom step, leaning out to set a lit lotus lantern on the water. The purse hangs heavy at his belt. Up the steps behind him the fire has just caught.",
+      "heard": "Three years. Take it and be quiet."
+    },
+    {
+      "id": "F22", "person": "P_jia", "hour": "hai", "zone": "west_bridgehead", "x": 63, "plane": "bank",
+      "look": { "head": "black gauze cap", "garment": "long silk robe", "prop": "lotus lantern; purse of cash-strings at the belt", "build": "plump" },
+      "cues": { "mud": true, "rain": null, "lantern": "unlit" },
+      "seen": "Walking toward the pawnshop door. The robe is dark and clings to him. The lantern in his hand is not lit, though every other lamp on the street is. His lips are moving.",
+      "heard": "",
+      "lamp": "There are no feet under the hem. Water runs from his sleeves and leaves no mark on the ground. There is river-weed in his cap. The clerk's lantern throws no shadow from him.",
+      "deadWhenPainted": true
+    },
+    {
+      "id": "F23", "person": "P_wen", "hour": "chen", "zone": "west_bridgehead", "x": 62, "plane": "bank",
+      "look": { "head": "clerk's soft cap", "garment": "plain blue gown", "prop": "wooden notice board", "build": "thin youth, ink-stained fingers" },
+      "cues": { "mud": false, "rain": null, "lantern": "none" },
+      "seen": "On a stool, hanging a notice board beside the pawnshop door.",
+      "heard": "Three years and a day unredeemed, and out they go. Master's rule."
+    },
+    {
+      "id": "F24", "person": "P_wen", "hour": "wei", "zone": "west_bridgehead", "x": 67, "plane": "indoors",
+      "look": { "head": "clerk's soft cap", "garment": "plain blue gown", "prop": "none", "build": "thin youth, ink-stained fingers" },
+      "cues": { "mud": false, "rain": "indoors", "lantern": "none" },
+      "seen": "Lunging across the counter with both hands out after a flying tray. Rings, combs and pins are scattering into the rain.",
+      "heard": "The forfeits! Master, the tray!"
+    },
+    {
+      "id": "F25", "person": "P_wen", "hour": "hai", "zone": "west_bridgehead", "x": 61, "plane": "bank",
+      "look": { "head": "clerk's soft cap", "garment": "plain blue gown", "prop": "shutter board", "build": "thin youth, ink-stained fingers" },
+      "cues": { "mud": true, "rain": null, "lantern": "lit" },
+      "seen": "A shutter board in his arms, half turned, staring. The knees of his gown are caked with dried mud. A lit lantern stands at his feet.",
+      "heard": "Master? You're soaked through. Master?"
+    },
+    {
+      "id": "F26", "person": "P_liu", "hour": "wu", "zone": "west_landing", "x": 88, "plane": "bank",
+      "look": { "head": "blue headcloth", "garment": "patched grey jacket and skirt, cloth shoes", "prop": "lantern pole with a round wooden butt; basket of paper lotus lanterns", "build": "small, thin woman" },
+      "cues": { "mud": false, "rain": null, "lantern": "none" },
+      "seen": "At a stall of paper lotus lanterns, none of them lit. The pole leans beside her. Tucked among the lanterns in her basket is a girl's red shoe, faded. She has stopped work and is staring at the water under the bridge.",
+      "heard": "Xiaoman...?"
+    },
+    {
+      "id": "F27", "person": "P_liu", "hour": "wei", "zone": "west_bridgehead", "x": 69, "plane": "bank",
+      "look": { "head": "blue headcloth", "garment": "patched grey jacket and skirt, cloth shoes", "prop": "basket covered with oilcloth", "build": "small, thin woman" },
+      "cues": { "mud": false, "rain": "awning", "lantern": "none" },
+      "seen": "Sheltering under the pawnshop awning with her basket covered. She has just picked something out of the wet at her feet: a silver hairpin with a plum-blossom head. She is not looking at the quarrel.",
+      "heard": "She wore this the morning she went. She was wearing it."
+    },
+    {
+      "id": "F28", "person": "P_liu", "hour": "xu", "zone": "west_landing", "x": 94, "plane": "bank",
+      "look": { "head": "blue headcloth", "garment": "straw rain-cape over everything, cloth shoes", "prop": "lantern pole with a round wooden butt, held level", "build": "small, thin" },
+      "cues": { "mud": true, "rain": null, "lantern": "lit" },
+      "seen": "Seen from behind, two steps above a kneeling man. A straw rain-cape, though the sky is clear. The pole is held level in both hands, butt end forward. A lit paper lantern sits on the step beside muddy cloth shoes.",
+      "heard": ""
+    },
+    {
+      "id": "F29", "person": "P_liu", "hour": "hai", "zone": "temple_steps", "x": 97, "plane": "bank",
+      "look": { "head": "blue headcloth", "garment": "patched grey jacket and skirt, cloth shoes", "prop": "a single candle", "build": "small, thin woman" },
+      "cues": { "mud": true, "rain": null, "lantern": "lit" },
+      "seen": "Kneeling before a heap of ash with a lit candle. Her skirt is wet to the knee, not merely muddy. She has no pole and no basket.",
+      "heard": "Rest now. It's done. Rest."
+    },
+    {
+      "id": "F30", "person": "P_hu", "hour": "wu", "zone": "bridge", "x": 50, "plane": "bank",
+      "look": { "head": "flat black cap with a red tassel", "garment": "belted tunic", "prop": "staff", "build": "broad" },
+      "cues": { "mud": false, "rain": null, "lantern": "none" },
+      "seen": "On the bridge with his staff held crosswise, forcing people back from the rail.",
+      "heard": "Back from the rail! Back! There's a child gone over!"
+    },
+    {
+      "id": "F31", "person": "P_hu", "hour": "wei", "zone": "west_bridgehead", "x": 72, "plane": "bank",
+      "look": { "head": "flat black cap with a red tassel", "garment": "belted tunic", "prop": "staff; oil-paper umbrella", "build": "broad" },
+      "cues": { "mud": false, "rain": "umbrella", "lantern": "none" },
+      "seen": "At the bridgehead post under an umbrella, one step taken toward the pawnshop.",
+      "heard": "Take it to the yamen, the pair of you. Not at my bridgehead."
+    },
+    {
+      "id": "F32", "person": "P_hu", "hour": "xu", "zone": "east_landing", "x": 13, "plane": "river",
+      "look": { "head": "flat black cap with a red tassel", "garment": "belted tunic", "prop": "staff; hand lantern", "build": "broad" },
+      "cues": { "mud": true, "rain": null, "lantern": "lit" },
+      "seen": "Squatting on the deck of the moored barge, holding a lit lantern over another man's work. His boots are muddy.",
+      "heard": "Dusk to dawn on a rice boat. And who's watching my bridgehead? Nobody."
+    },
+    {
+      "id": "F33", "person": "P_hui", "hour": "si", "zone": "east_landing", "x": 10, "plane": "bank",
+      "look": { "head": "shaven", "garment": "grey robe and patched kasaya", "prop": "handcart carrying a tall paper effigy; handbell", "build": "spare, upright" },
+      "cues": { "mud": false, "rain": null, "lantern": "none" },
+      "seen": "Pushing a handcart along the towpath with a paper effigy twice his height on it. He is steering round spilled charcoal.",
+      "heard": "Mind the charcoal. We are to be on the bridge by noon."
+    },
+    {
+      "id": "F34", "person": "P_hui", "hour": "wu", "zone": "bridge", "x": 53, "plane": "bank",
+      "look": { "head": "shaven", "garment": "grey robe and patched kasaya", "prop": "handcart carrying a tall paper effigy; handbell", "build": "spare, upright" },
+      "cues": { "mud": false, "rain": null, "lantern": "none" },
+      "seen": "On the crest of the bridge with the effigy cart stuck fast in a press of people who have all turned to the rail.",
+      "heard": "Let the Great Lord through! We burn at Xu, not before!"
+    },
+    {
+      "id": "F35", "person": "P_hui", "hour": "xu", "zone": "temple_steps", "x": 96, "plane": "bank",
+      "look": { "head": "shaven", "garment": "grey robe and patched kasaya", "prop": "torch", "build": "spare, upright" },
+      "cues": { "mud": true, "rain": null, "lantern": "lit" },
+      "seen": "Holding a torch to the paper effigy. The flame has just taken. He faces the fire; the river is behind him.",
+      "heard": "For all who died by water, by fire, by the road: eat, and go."
+    },
+    {
+      "id": "F36", "person": "P_zhou", "hour": "si", "zone": "east_landing", "x": 11, "plane": "bank",
+      "look": { "head": "bamboo hat", "garment": "trousers rolled to the knee, barefoot", "prop": "none in hand", "build": "tall, thin old man" },
+      "cues": { "mud": false, "rain": null, "lantern": "none" },
+      "seen": "Bent double on the towpath, picking up charcoal beside a kneeling man. Behind him on the ground lies a pole with a red pennant.",
+      "heard": "All right, all right, I'm helping. The pennant can wait a moment."
+    },
+    {
+      "id": "F37", "person": "P_zhou", "hour": "wei", "zone": "east_landing", "x": 18, "plane": "river",
+      "look": { "head": "bamboo hat", "garment": "straw rain-cape, trousers rolled, barefoot", "prop": "ferry pole", "build": "tall, thin old man" },
+      "cues": { "mud": false, "rain": "cape", "lantern": "none" },
+      "seen": "Poling the empty ferry through heavy rain in a straw cape.",
+      "heard": "Forty years I've shown that pennant. Once I put it down. Once."
+    },
+    {
+      "id": "F38", "person": "P_ge", "hour": "wu", "zone": "west_bridgehead", "x": 74, "plane": "bank",
+      "look": { "head": "topknot with a long pin", "garment": "long robe with a yin-yang hem", "prop": "horsetail whisk; talismans", "build": "lean" },
+      "cues": { "mud": false, "rain": null, "lantern": "none" },
+      "seen": "At a stall under a banner marked 葛, hung with strips of yellow paper. He is pointing at the bridge with his whisk.",
+      "heard": "Zhongyuan, and a child in the water! She's reaching today, neighbours. Thirty cash keeps her hand off you."
+    },
+    {
+      "id": "F39", "person": "P_ge", "hour": "shen", "zone": "west_bridgehead", "x": 71, "plane": "bank",
+      "look": { "head": "topknot with a long pin", "garment": "long robe with a yin-yang hem", "prop": "horsetail whisk; talismans", "build": "lean" },
+      "cues": { "mud": true, "rain": null, "lantern": "none" },
+      "seen": "Holding out a strip of yellow paper and taking coins with the other hand. The yin-yang hem is brown with mud.",
+      "heard": "Seized the donkey's leg, did she? Then she's hungry. Tie this to the bridle."
+    },
+    {
+      "id": "F40", "person": "P_ge", "hour": "xu", "zone": "temple_steps", "x": 98, "plane": "bank",
+      "look": { "head": "topknot with a long pin", "garment": "long robe with a yin-yang hem", "prop": "horsetail whisk; string of cash", "build": "lean" },
+      "cues": { "mud": true, "rain": null, "lantern": "lit" },
+      "seen": "On the temple steps facing the fire, threading coins onto a string. His face is lit red.",
+      "heard": "Eleven sold. Bless the drowned girl."
+    },
+    {
+      "id": "G1", "person": "P_man", "hour": "chen", "zone": "east_landing", "x": 3, "plane": "river",
+      "look": { "head": "loose wet hair", "garment": "pale jacket; one red shoe, one bare foot", "prop": "none", "build": "girl of about fifteen" },
+      "cues": { "mud": false, "rain": null, "lantern": "none" },
+      "seen": "", "heard": "",
+      "lamp": "A girl sits on the mooring post at the waterline with her arms round her knees, watching the boy behind the willow. She is smiling a little. The donkey is ten paces up the bank from her. Her hands are nowhere near it.",
+      "yinOnly": true
+    },
+    {
+      "id": "G2", "person": "P_man", "hour": "wu", "zone": "bridge", "x": 48, "plane": "river",
+      "look": { "head": "loose wet hair", "garment": "pale jacket; one red shoe, one bare foot", "prop": "none", "build": "girl of about fifteen" },
+      "cues": { "mud": false, "rain": null, "lantern": "none" },
+      "seen": "", "heard": "",
+      "lamp": "Chest-deep in the river under the pier, both arms raised above her head. Her palms are flat under the feet of the boy on the footing.",
+      "yinOnly": true
+    },
+    {
+      "id": "G3", "person": "P_man", "hour": "xu", "zone": "west_landing", "x": 95, "plane": "bank",
+      "look": { "head": "loose wet hair", "garment": "pale jacket; one red shoe, one bare foot", "prop": "none", "build": "girl of about fifteen" },
+      "cues": { "mud": false, "rain": null, "lantern": "none" },
+      "seen": "", "heard": "",
+      "lamp": "Behind the figure in the cape, heels dug in, both fists knotted in the straw. She is pulling backward with all her weight. Her mouth is open.",
+      "yinOnly": true
+    }
+  ],
+  "objects": [
+    { "id": "B1", "zone": "east_landing", "x": 17, "hour": "si", "name": "Grain barge, first sighting", "seen": "A loaded grain barge coming upstream past the willow. The mast is standing." },
+    { "id": "B2", "zone": "bridge", "x": 44, "hour": "wu", "name": "Grain barge, second sighting", "seen": "The same barge wedged under the arch, bow to the left. The masthead has cracked against the timbers." },
+    { "id": "B3", "zone": "east_landing", "x": 14, "hour": "xu", "name": "Grain barge, third sighting", "seen": "The same barge tied up at the east mooring. The broken mast lies along the deck. A long boat pole with an iron hook lies beside it." },
+    { "id": "O_pennant", "zone": "east_landing", "x": 11, "name": "Red pennant", "seen": "A pole with a red pennant, lying flat on the towpath among the spilled charcoal." },
+    { "id": "O_sign_sun", "zone": "east_bridgehead", "x": 29, "name": "Wine-shop banner", "seen": "A banner reading 孙家酒 (Sun family wine)." },
+    { "id": "O_sign_jia", "zone": "west_bridgehead", "x": 65, "name": "Pawnshop sign", "seen": "A large character 解 (pledges) and below it, smaller, 贾 (Jia)." },
+    { "id": "O_board", "zone": "west_bridgehead", "x": 62, "name": "Forfeit board", "seen": "Pledges unredeemed three years and a day are forfeit and sold. This Zhongyuan: the pledges of Zhongyuan three years past." },
+    { "id": "O_banner_ge", "zone": "west_bridgehead", "x": 73, "name": "Talisman banner", "seen": "葛 (Ge). Talismans against water, fire and wandering dead." },
+    { "id": "O_shoe", "zone": "west_landing", "x": 93, "name": "Red shoe", "seen": "A girl's red embroidered shoe set upright on the second step, toe to the water. It is dry. One side is faded, as if it had long lain folded. The strap has been mended with blue thread.", "lamp": "The lamp shows the shoe exactly as it is. It is only a shoe." },
+    { "id": "O_pole", "zone": "west_landing", "x": 86, "name": "Drifting pole", "seen": "A pole with a round wooden butt, turning slowly on the river among the lotus lanterns." }
+  ],
+  "documents": [
+    {
+      "id": "D1", "title": "Temple notice for Zhongyuan", "kind": "notice", "author": "The monk Huiming",
+      "entries": [
+        { "id": "D1.si", "truth": "true", "text": "At Si the Great Lord leaves the East Gate and goes by the towpath past the willow landing." },
+        { "id": "D1.wu", "truth": "true", "text": "At Wu he crosses the Rainbow Bridge." },
+        { "id": "D1.xu", "truth": "true", "text": "At Xu he is burned on the temple steps. When the flame is lit, and not before, river lanterns may be released." },
+        { "id": "D1.hai", "truth": "true", "text": "From Hai until dawn, vigil for those who died by water. Names to be given to Huiming." }
+      ]
+    },
+    {
+      "id": "D2", "title": "Vigil list", "kind": "list", "author": "The monk Huiming",
+      "entries": [
+        { "id": "D2.a", "truth": "true", "text": "Kept vigil from the first drum of Hai until dawn and did not leave: Liu-shi the lantern maker, for her daughter, alone, as each year." }
+      ]
+    },
+    {
+      "id": "D3", "title": "Household register, Bridge Ward", "kind": "register", "author": "Ward headman",
+      "entries": [
+        { "id": "D3.sun", "truth": "true", "text": "East bridgehead. Sun Siniang, widow, wine seller. One son, called Shuan, eight years." },
+        { "id": "D3.jia", "truth": "true", "text": "West bridgehead. Jia Shouren, 51, pawnbroker. Lodging with him: Wen Xiaoyi, 19, clerk." },
+        { "id": "D3.liu", "truth": "true", "text": "West landing. Liu-shi, 46, widow, maker of paper lanterns." },
+        { "id": "D3.man", "truth": "partial", "text": "Daughter of the above, Xiaoman. Struck off. Drowned at the west landing on the night of Zhongyuan three years past, aged 15. By mischance. Body not recovered. One red shoe found on the step and returned to the mother." },
+        { "id": "D3.zhou", "truth": "true", "text": "East landing. Zhou, called Laodu, 63, ferryman. Holds the pennant duty." },
+        { "id": "D3.hu", "truth": "true", "text": "Bridge post. Hu San, 34, constable." }
+      ]
+    },
+    {
+      "id": "D4", "title": "Duty board of the bridge post", "kind": "notice", "author": "Bridge warden",
+      "entries": [
+        { "id": "D4.day", "truth": "true", "text": "By day: Hu San at the west bridgehead." },
+        { "id": "D4.wei", "truth": "true", "text": "Wei: heavy rain, the whole hour. None before, none after." },
+        { "id": "D4.you", "truth": "true", "text": "From You, by order, following the barge strike: Hu San to guard the grain barge at the east mooring until dawn. West bridgehead: unposted." }
+      ]
+    },
+    {
+      "id": "D5", "title": "River pass of the grain barge", "kind": "receipt", "author": "Toll station",
+      "entries": [
+        { "id": "D5.crew", "truth": "true", "text": "Master: Lu Qi. Pole: He Liu. Cargo: two hundred shi of rice." },
+        { "id": "D5.debt", "truth": "true", "text": "Cargo stands pledged to Jia's pawnshop at the Rainbow Bridge against a note of forty strings." }
+      ]
+    },
+    {
+      "id": "D6", "title": "Ledger of Jia's pawnshop", "kind": "ledger", "author": "Jia Shouren and Wen Xiaoyi",
+      "entries": [
+        { "id": "D6.chen", "truth": "true", "text": "Today, Chen. Board hung. Forfeits of three years laid out on the counter tray. (Wen)" },
+        { "id": "D6.wei", "truth": "true", "text": "Today, Wei. Lu Qi asks twenty strings more for a mast. Refused. His note of forty called in for tomorrow. (Jia)" },
+        { "id": "D6.old", "truth": "true", "text": "Zhongyuan three years past, Xu. One silver hairpin, plum-blossom head. Taken in. No ticket issued. No pledger's name. (in the master's own hand)" }
+      ]
+    },
+    {
+      "id": "D7", "title": "Master Ge's account book", "kind": "ledger", "author": "Ge Daoren",
+      "entries": [
+        { "id": "D7.shen", "truth": "mistaken", "text": "Shen. Niu Da the charcoal man, one beast-calming talisman, thirty cash. His donkey was seized by the drowned girl at the east landing this morning." },
+        { "id": "D7.xu", "truth": "true", "text": "Xu. Sold eleven at the burning. Stayed until the ash was cold." }
+      ]
+    },
+    {
+      "id": "D8", "title": "Depositions taken at the yamen the next morning", "kind": "deposition", "author": "Yamen clerk",
+      "entries": [
+        { "id": "D8.wen", "truth": "true", "text": "Wen Xiaoyi: My master quarrelled with the barge master Lu Qi, who said the river should take him. At the first drum of Hai I was putting up the shutters. My master came in past me with his lantern in his hand and said nothing. His robe was dripping. In the morning his bed had not been slept in." },
+        { "id": "D8.he", "truth": "lie", "text": "He Liu: I hooked the wine-seller's boy out from under the bridge with my pole. His mother gave me a jar for it. I drank it and slept under her awning and know nothing else." },
+        { "id": "D8.niu", "truth": "mistaken", "text": "Niu Da: Something in the water took hold of my donkey's leg at the east landing. I did not see it. I know what it was." },
+        { "id": "D8.ge", "truth": "mistaken", "text": "Ge Daoren: I found the shoe on the step at dawn. It is the drowned girl's. She has taken her substitute and the matter is closed." },
+        { "id": "D8.liu", "truth": "partial", "text": "Liu-shi: I sold Master Jia his lotus lantern at dusk, as I have each Zhongyuan these three years. Then I went up to the vigil." },
+        { "id": "D8.sun", "truth": "true", "text": "Sun Siniang: My boy says a cold sister lifted him out. Children say anything. I was at my own bank with him when the fire was lit and saw nothing across the river." }
+      ]
+    },
+    {
+      "id": "D9", "title": "Inquest form", "kind": "inquest", "author": "County coroner",
+      "entries": [
+        { "id": "D9.found", "truth": "true", "text": "Jia Shouren. Found at dawn in the water at the foot of the west landing steps." },
+        { "id": "D9.drowned", "truth": "true", "text": "Froth at mouth and nose. Belly distended. River silt under the fingernails. He went into the water alive." },
+        { "id": "D9.bruise", "truth": "true", "text": "One bruise between the shoulder blades, round, the size of a cup's mouth. Skin unbroken." },
+        { "id": "D9.limbs", "truth": "true", "text": "Ankles and wrists unmarked." },
+        { "id": "D9.purse", "truth": "true", "text": "Purse at the belt, three strings of cash, untouched." },
+        { "id": "D9.time", "truth": "true", "text": "Skin of hands and feet white and deeply wrinkled. In the water since well before midnight." }
+      ]
+    },
+    {
+      "id": "D10", "title": "Colophons mounted after the painting", "kind": "colophon", "author": "Two hands",
+      "entries": [
+        { "id": "D10.collector", "truth": "mistaken", "text": "A later owner: Here is the pawnbroker Jia, who as all that town knows was taken by the water ghost of the Rainbow Bridge. He walked home at Hai, his clerk saw him, and in the small hours she drew him out again. Her shoe was on the step. No living hand was in it." },
+        { "id": "D10.painter", "truth": "true", "text": "The painter: I painted each of them as I saw them, and one of them as I ought not to have been able to see him." }
+      ]
+    },
+    {
+      "id": "D11", "title": "Ordinances of the Rainbow Bridge", "kind": "ordinance", "author": "County office",
+      "entries": [
+        { "id": "D11.pennant", "truth": "true", "text": "The ferryman of the east landing shall show the red pennant to every masted vessel coming upstream. Vessels shall lower their masts at the willow on seeing it." },
+        { "id": "D11.lamps", "truth": "true", "text": "Lamps are to be lit at You and not before, for fear of fire." }
+      ]
+    },
+    {
+      "id": "D12", "title": "Gate-tax receipt", "kind": "receipt", "author": "East Gate",
+      "entries": [
+        { "id": "D12.a", "truth": "true", "text": "Chen. Niu Da. Charcoal, two baskets. One donkey. Tax paid." }
+      ]
+    }
+  ],
+  "incidents": [
+    {
+      "id": "I1", "title": "The donkey rears at the east landing", "zone": "east_landing", "hour": "chen",
+      "participants": ["P_niu", "P_shuan"], "causes": [], "verdict": "ren",
+      "believed": { "verdict": "gui", "note": "Niu Da and Master Ge say the drowned girl seized the donkey's leg." },
+      "truth": "Shuanzi lit one firecracker behind the willow to make the donkey jump. The ghost was at the waterline, watching, ten paces away."
+    },
+    {
+      "id": "I2", "title": "No pennant is shown to the barge", "zone": "east_landing", "hour": "si",
+      "participants": ["P_zhou", "P_niu", "P_lu"], "causes": ["I1"], "verdict": "tian",
+      "truth": "The spilled charcoal blocked the towpath. Old Zhou put the pennant down to help pick it up, and the grain barge passed the willow with its mast standing."
+    },
+    {
+      "id": "I3", "title": "The barge strikes the bridge", "zone": "bridge", "hour": "wu",
+      "participants": ["P_lu", "P_he", "P_hui", "P_hu"], "causes": ["I2"], "verdict": "tian",
+      "truth": "The mast struck the arch while the effigy procession was on the crest. Everyone on the bridge pressed to the rail."
+    },
+    {
+      "id": "I4", "title": "A child goes into the river and comes out again", "zone": "bridge", "hour": "wu",
+      "participants": ["P_shuan", "P_man"], "causes": ["I3"], "verdict": "gui",
+      "believed": { "verdict": "ren", "note": "He Liu says he hooked the boy out with his pole." },
+      "truth": "Shuanzi was pushed over the rail in the crush. Xiaoman, who needed exactly this to be free, lifted him onto the footing."
+    },
+    {
+      "id": "I5", "title": "A loan is refused at the pawnshop", "zone": "west_bridgehead", "hour": "wei",
+      "participants": ["P_lu", "P_jia", "P_wen"], "causes": ["I3"], "verdict": "ren",
+      "truth": "Lu Qi needed twenty strings for a mast. Jia refused and called in the forty already owed. Lu swept the forfeit tray off the counter and cursed him by the river."
+    },
+    {
+      "id": "I6", "title": "A hairpin is recognised", "zone": "west_bridgehead", "hour": "wei",
+      "participants": ["P_liu", "P_wen"], "causes": ["I5"], "verdict": "tian",
+      "truth": "The tray's contents scattered into the rain. The hairpin Xiaoman wore on the day she died landed at the feet of her mother, who was sheltering under the awning."
+    },
+    {
+      "id": "I7", "title": "The west bridgehead is left unwatched", "zone": "west_bridgehead", "hour": "you",
+      "participants": ["P_hu"], "causes": ["I3"], "verdict": "ren", "offScroll": true,
+      "truth": "The warden ordered Hu San across the river to guard the damaged barge. From You nobody stood between the pawnshop and the landing."
+    },
+    {
+      "id": "I8", "title": "The pawnbroker drowns", "zone": "west_landing", "hour": "xu",
+      "participants": ["P_jia", "P_liu"], "causes": ["I6", "I7"], "verdict": "ren",
+      "believed": { "verdict": "gui", "note": "The town, Master Ge and the later colophon say the water ghost took him in the small hours." },
+      "truth": "As the effigy caught and every back was turned, Widow Liu drove the butt of her lantern pole between Jia's shoulders, stood in the water until he was still, and set her daughter's shoe on the step. Her daughter's ghost was trying to pull her away."
+    }
+  ],
+  "derivations": [
+    { "target": "I1.participants", "sources": ["F01", "F04", "D12.a"], "reasoning": "The man with the rearing donkey is the charcoal seller on the gate receipt. The child behind the willow with a lit incense stick and a string missing one cracker is in the same moment." },
+    { "target": "I1.hour", "sources": ["D12.a", "F02", "F33", "D1.si"], "reasoning": "He came through the gate at Chen with full baskets. The baskets are still full here and already spilled when the effigy passes at Si, so the rearing is before Si." },
+    { "target": "I1.causes", "sources": ["F01", "D12.a"], "reasoning": "Nothing painted is earlier than Chen at this landing; he has only just come from the gate. This card is a root." },
+    { "target": "I1.verdict", "sources": ["F01", "F04", "G1"], "reasoning": "Scorched red paper at the hooves, a cracker missing from the boy's string, and under the lamp the ghost sits ten paces off with her arms round her knees. A living child meant it. Not the dead." },
+    { "target": "I2.participants", "sources": ["F36", "F02", "F12", "O_pennant"], "reasoning": "The ferryman is bent over the charcoal with the pennant on the ground, beside the charcoal seller, while the barge master calls for the pennant." },
+    { "target": "I2.hour", "sources": ["F33", "D1.si"], "reasoning": "The effigy is steering round the same spilled charcoal, and the notice puts the effigy at the willow landing at Si." },
+    { "target": "I2.causes", "sources": ["F02", "F36", "F37"], "reasoning": "The charcoal is on the towpath because the donkey reared; the ferryman says the pennant can wait while he helps, and later that he put it down once." },
+    { "target": "I2.verdict", "sources": ["F36", "F37", "D11.pennant"], "reasoning": "The duty was real and it lapsed, but he put the pennant down to help a neighbour. Nobody meant the barge to come on." },
+    { "target": "I3.participants", "sources": ["F13", "F16", "F34", "F30", "B2"], "reasoning": "Master on the cabin roof, poleman at the bow, the monk's cart stuck on the crest, the constable at the rail." },
+    { "target": "I3.hour", "sources": ["F34", "D1.wu"], "reasoning": "The effigy is on the bridge, and the notice puts it there at Wu." },
+    { "target": "I3.causes", "sources": ["F12", "B1", "D11.pennant"], "reasoning": "A vessel lowers its mast on seeing the pennant. The master asked where the pennant was and came on with the mast standing." },
+    { "target": "I3.verdict", "sources": ["F12", "F13"], "reasoning": "He asked for the signal and is shouting to get the mast down. Nobody wanted this." },
+    { "target": "I4.participants", "sources": ["F05", "F30", "G2"], "reasoning": "The constable shouts that a child has gone over; the soaked boy is on the footing; under the lamp the girl's palms are beneath his feet." },
+    { "target": "I4.hour", "sources": ["F05", "B2", "F34", "D1.wu"], "reasoning": "The boy sits beside the stern of the barge while it is wedged, which is the Wu sighting." },
+    { "target": "I4.causes", "sources": ["F30", "F34"], "reasoning": "The crowd pressed to the rail to watch the strike, and the child went over in the press." },
+    { "target": "I4.verdict", "sources": ["F16", "F05", "F06", "G2", "D8.he", "F09"], "reasoning": "The poleman claims the rescue, but he is at the bow with his back to the stern where the boy is. The boy says twice it was a cold-handed sister. The lamp shows her lifting him." },
+    { "target": "I5.participants", "sources": ["F14", "F20", "F24", "D6.wei"], "reasoning": "The man in the dripping hat names Jia and a mast; the man behind the counter names Master Lu; the clerk lunges for the tray. The ledger records the refusal." },
+    { "target": "I5.hour", "sources": ["F14", "D4.wei", "D6.wei"], "reasoning": "It is raining, rain fell only in Wei, and the ledger entry is dated Wei." },
+    { "target": "I5.causes", "sources": ["F14", "F19", "B2"], "reasoning": "He wants twenty strings for a mast. The mast broke on the bridge, as the pawnbroker himself predicted from his doorway." },
+    { "target": "I5.verdict", "sources": ["F20", "D6.wei"], "reasoning": "Refusing the loan and calling in the note was the pawnbroker's deliberate choice, written in his own ledger." },
+    { "target": "I6.participants", "sources": ["F27", "F24", "D3.liu"], "reasoning": "The woman in the blue headcloth under the awning holds a hairpin from the scattered tray the clerk is lunging after." },
+    { "target": "I6.hour", "sources": ["F27", "F14", "D4.wei"], "reasoning": "She is sheltering from rain in the same scene as the quarrel." },
+    { "target": "I6.causes", "sources": ["F14", "F24", "D6.chen", "O_board"], "reasoning": "The hairpin was on the forfeit tray, and the tray reached her feet because the barge master swept it off the counter." },
+    { "target": "I6.verdict", "sources": ["F27", "F14"], "reasoning": "She was only sheltering and is not even watching the quarrel; he was only angry. Nobody meant her to see it." },
+    { "target": "I7.participants", "sources": ["D4.you", "F32", "D3.hu"], "reasoning": "The duty board names Hu San, and the man in the tasselled cap is on the barge at night complaining about it." },
+    { "target": "I7.hour", "sources": ["D4.you", "F31", "F32"], "reasoning": "He is still at the west bridgehead in the Wei rain and on the barge by Xu. The board gives the change at You." },
+    { "target": "I7.causes", "sources": ["D4.you", "B3"], "reasoning": "The order says it follows the barge strike, and the barge he guards is the one with the broken mast." },
+    { "target": "I7.verdict", "sources": ["D4.you", "F32"], "reasoning": "A written order by the warden. Deliberate, and innocent." },
+    { "target": "I8.participants", "sources": ["F21", "F28", "F29", "O_shoe", "F26", "O_pole"], "reasoning": "The kneeling man is Jia. The figure behind him has the blue headcloth, cloth shoes and round-butted lantern pole of the lantern maker; an hour later she is wet to the knee with no pole; the shoe on the step is the faded one from her basket." },
+    { "target": "I8.hour", "sources": ["F21", "F35", "D1.xu", "D9.time"], "reasoning": "He is launching a lantern as the fire catches. Lanterns go out when the flame is lit, at Xu. The coroner has him in the water since well before midnight." },
+    { "target": "I8.causes", "sources": ["F27", "D6.old", "D3.man", "D4.you"], "reasoning": "Motive: the hairpin her daughter wore that morning entered Jia's ledger, unticketed, the night she drowned. Opportunity: the bridgehead above the landing was unposted from You." },
+    { "target": "I8.verdict", "sources": ["D9.bruise", "D9.limbs", "O_shoe", "G3", "F22", "D9.purse"], "reasoning": "A round bruise on the back is a push with a pole butt. The shoe is dry and long kept, so it did not come out of the river. Under the lamp the ghost is pulling the killer back. The Hai sighting that supports the ghost story is of a dead man." },
+
+    { "target": "P_niu.identity", "sources": ["D12.a", "D7.shen", "F01"], "reasoning": "Gate receipt and talisman book both name Niu Da the charcoal man with a donkey; only one figure has one." },
+    { "target": "P_niu.want", "sources": ["F02", "F03", "D12.a"], "reasoning": "He brought two baskets in, will not leave a lump on the path, and has empty baskets by Shen." },
+    { "target": "P_niu.fate", "sources": ["F03", "D8.niu"], "reasoning": "Seen at Shen and deposing next morning." },
+    { "target": "P_shuan.identity", "sources": ["D3.sun", "F08", "F06"], "reasoning": "The register gives the wine seller one son, Shuan, eight; she calls the name; he is the only child painted." },
+    { "target": "P_shuan.want", "sources": ["F04", "F01"], "reasoning": "Hiding with lit incense and a string of firecrackers, delighted at the donkey." },
+    { "target": "P_shuan.fate", "sources": ["F07", "D8.sun"], "reasoning": "Launching a lantern at Xu, and his mother speaks of him next morning." },
+    { "target": "P_sun.identity", "sources": ["O_sign_sun", "D3.sun", "F10"], "reasoning": "The Sun banner, the register entry, and the jar marked Sun in her hands." },
+    { "target": "P_sun.want", "sources": ["F08", "F11", "D3.sun"], "reasoning": "She named him Tether, tied a lock on him, and will not let him a step nearer the water." },
+    { "target": "P_sun.fate", "sources": ["F11", "D8.sun"], "reasoning": "Seen at Xu and deposing next morning." },
+    { "target": "P_lu.identity", "sources": ["D5.crew", "F20", "F12"], "reasoning": "The pass names the master as Lu Qi; Jia calls the man in the wide hat Master Lu; he is the one at the tiller." },
+    { "target": "P_lu.want", "sources": ["D5.debt", "F14", "F15"], "reasoning": "The cargo is pledged for forty strings due tomorrow, and he says the rice will rot." },
+    { "target": "P_lu.fate", "sources": ["D8.wen", "F15", "F32"], "reasoning": "The clerk names him at the yamen. He was on the barge all night with the constable." },
+    { "target": "P_he.identity", "sources": ["D5.crew", "F16", "D8.he"], "reasoning": "The pass names He Liu as pole; one figure carries the hooked pole; his deposition matches the wine and the awning." },
+    { "target": "P_he.want", "sources": ["F17", "F18", "D8.he"], "reasoning": "He boasts to the wine seller with his hand already on the jar, and ends the day asleep beside it." },
+    { "target": "P_he.fate", "sources": ["F18", "D8.he"], "reasoning": "Asleep at Xu and deposing next morning." },
+    { "target": "P_jia.identity", "sources": ["O_sign_jia", "D3.jia", "F14"], "reasoning": "The shop sign, the register, and the barge master shouting his name across the counter." },
+    { "target": "P_jia.want", "sources": ["F21", "D8.liu", "D6.old"], "reasoning": "He buys the same lantern every Zhongyuan for three years, counted from the night of the unticketed hairpin, and says: three years, take it and be quiet." },
+    { "target": "P_jia.fate", "sources": ["D9.drowned", "D9.bruise", "F28", "D9.found"], "reasoning": "Alive when he went in, with a pole-butt bruise on his back and a figure behind him holding a pole butt-forward." },
+    { "target": "P_wen.identity", "sources": ["D3.jia", "D6.chen", "F23"], "reasoning": "The register lodges the clerk Wen Xiaoyi with Jia; the ledger says Wen hung the board; one figure hangs it." },
+    { "target": "P_wen.want", "sources": ["F23", "F24", "F25"], "reasoning": "Master's rule in the morning, master, the tray at noon, master at night. He is afraid for his place." },
+    { "target": "P_wen.fate", "sources": ["F25", "D8.wen"], "reasoning": "Seen at Hai and deposing next morning." },
+    { "target": "P_liu.identity", "sources": ["D3.liu", "D2.a", "F26"], "reasoning": "The register and the vigil list name Liu-shi the lantern maker; one figure keeps a lotus-lantern stall at the west landing." },
+    { "target": "P_liu.want", "sources": ["D2.a", "D8.liu", "F29", "D1.hai"], "reasoning": "She keeps the vigil alone each year, and is on the temple steps at Hai." },
+    { "target": "P_liu.fate", "sources": ["D10.collector", "D8.ge", "D2.a"], "reasoning": "The town settled on the ghost and the vigil list gave her the whole night. Nobody looked at her." },
+    { "target": "P_hu.identity", "sources": ["D3.hu", "D4.day", "F31"], "reasoning": "Register and duty board name Hu San at the west bridgehead; the man in the tasselled cap calls it his bridgehead." },
+    { "target": "P_hu.want", "sources": ["F31", "F32", "D4.day"], "reasoning": "He guards his bridgehead by day and resents being kept dusk to dawn on a rice boat." },
+    { "target": "P_hu.fate", "sources": ["F32", "D4.you"], "reasoning": "On the barge at Xu, posted there until dawn." },
+    { "target": "P_hui.identity", "sources": ["D1.si", "D2.a", "F33"], "reasoning": "The notice and the vigil list are his; he is the only monk and he moves the effigy." },
+    { "target": "P_hui.want", "sources": ["F33", "F34", "D1.xu"], "reasoning": "On the bridge by noon; we burn at Xu, not before." },
+    { "target": "P_hui.fate", "sources": ["F35", "D2.a"], "reasoning": "Lights the fire at Xu and keeps the vigil list until dawn." },
+    { "target": "P_zhou.identity", "sources": ["D3.zhou", "D11.pennant", "F02", "O_pennant"], "reasoning": "The register gives the ferryman Zhou the pennant duty; the charcoal seller calls the man beside the fallen pennant Uncle Zhou." },
+    { "target": "P_zhou.want", "sources": ["F37", "D3.zhou", "D11.pennant"], "reasoning": "Forty years of showing the pennant, and one lapse he cannot stop thinking about." },
+    { "target": "P_zhou.fate", "sources": ["F37", "D3.zhou"], "reasoning": "Still working the ferry after the strike. Nothing later touches him." },
+    { "target": "P_ge.identity", "sources": ["O_banner_ge", "D7.shen", "F39"], "reasoning": "The Ge banner, and his book records the sale to the charcoal man that one figure is making." },
+    { "target": "P_ge.want", "sources": ["F38", "F40", "D7.xu"], "reasoning": "He cries up the ghost to the crowd and blesses the drowned girl for eleven sales." },
+    { "target": "P_ge.fate", "sources": ["F40", "D8.ge"], "reasoning": "At the fire at Xu, at the yamen in the morning." },
+    { "target": "P_man.identity", "sources": ["D3.man", "F26", "G2", "F07"], "reasoning": "The register records a drowned daughter with one shoe recovered. The widow says her name at the water. The girl under the lamp wears one red shoe, and the boy speaks of a sister with one shoe." },
+    { "target": "P_man.want", "sources": ["G2", "G3", "D8.ge"], "reasoning": "A drowned ghost is freed by a substitute, as Ge himself says. She had the boy in her hands and lifted him out, and she tried to stop the killing. She wants to leave, and will not buy it that way." },
+    { "target": "P_man.fate", "sources": ["D3.man", "G3", "D6.old"], "reasoning": "Drowned three years ago and still here under the lamp at Xu. The ledger entry from that same night is why the register's 'by mischance' is only part of the truth." },
+
+    { "target": "F18.person", "sources": ["F18", "F17", "B3", "F15", "F32"], "reasoning": "Face hidden and no pole. The empty Sun jar is the one given at Shen. By elimination among men at Xu: the barge master and constable are on the barge, and the hooked pole lies on its deck, away from its owner." },
+    { "target": "F22.hour", "sources": ["F25", "D8.wen", "D11.lamps"], "reasoning": "The clerk beside him is putting up shutters, which he swears was the first drum of Hai." },
+    { "target": "F22.dead", "sources": ["F22", "D9.time", "D10.painter", "F21"], "reasoning": "An unlit lantern on a street of lit ones; in the water since well before midnight; the painter saw one man he ought not to have seen. The lamp confirms it. This figure comes after his death, so it cannot be used to date the death." },
+    { "target": "F28.person", "sources": ["F28", "F26", "F29", "F37", "F35", "F40", "F07", "F11", "F15", "F32", "F18"], "reasoning": "The cape suggests the ferryman, but he is tall and barefoot and wears a bamboo hat. Everyone else painted at Xu is placed elsewhere: two on the east bank, two on the barge, one asleep, two facing the fire. Headcloth, cloth shoes and pole leave the lantern maker." }
+  ],
+  "solveOrder": [
+    "Learn the three clocks from the documents: effigy timetable (D1), rain in Wei (D4), lamps at You (D11). Sort every figure into before rain / in rain / after rain / after dark.",
+    "Name the easy people from signs and the register: Sun, Jia, Ge, the monk, the constable, the only child.",
+    "Read the barge's three sightings as one boat and seal I2 and I3: pennant down, mast up, strike at Wu.",
+    "Work back from the spilled charcoal to I1. Resist the ghost story: firecracker scraps and the boy's string decide it.",
+    "Seal I5 from the rain, the ledger and the quarrel. This gives the obvious suspect, Lu Qi.",
+    "Notice the woman under the awning is not watching the quarrel. Tie the hairpin to the old ledger entry and the register: I6.",
+    "Use the duty board for I7, and notice it also gives Lu Qi an all-night witness.",
+    "Settle I4: place the poleman at the bow and the boy at the stern, listen to the boy, then use the lamp.",
+    "Face the contradiction: the clerk truthfully saw Jia at Hai, but the coroner has him in the water before midnight. The painter's colophon and the unlit lantern resolve it; the lamp confirms.",
+    "Place everyone at Xu. Eliminate until only the lantern maker can be the caped figure. The shoe, the bruise and her wet skirt close I8."
+  ],
+  "redHerrings": [
+    "The ghost is really present at the east landing in the Chen hour. The lamp shows her, which tempts a verdict of haunting on I1. She is ten paces from the donkey.",
+    "Lu Qi threatened Jia in front of witnesses and owes him forty strings. He is on the barge with the constable at Xu.",
+    "He Liu owns a pole and claims a rescue he did not make. His pole is on the barge deck at Xu and he is asleep across the river.",
+    "The straw rain-cape on the Xu figure points to the ferryman, the only other person painted in one.",
+    "Master Ge profits from every haunting and finds the shoe. He is facing the fire at Xu and his own book keeps him there until the ash is cold.",
+    "The clerk's deposition is entirely honest and still misleads: it moves the death to after Hai, when the widow has an unbroken alibi at the vigil.",
+    "The later owner's colophon states the ghost verdict as settled fact.",
+    "The register says Xiaoman drowned by mischance."
+  ]
+}
