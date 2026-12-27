@@ -9,7 +9,10 @@ export default defineConfig({
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 1 : 0,
   reporter: process.env.CI ? [["github"], ["html", { open: "never" }]] : "list",
+  // CI has no graphics card, so the canvas is drawn by the processor there.
+  timeout: process.env.CI ? 60_000 : 30_000,
   use: {
+    contextOptions: { reducedMotion: "reduce" },
     baseURL: `http://localhost:${PORT}`,
     locale: "en-US",
     trace: "retain-on-failure",

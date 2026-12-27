@@ -21,6 +21,8 @@ const PANEL = 1000;
 const PANELS = WORLD_WIDTH / PANEL;
 /** How gradually a settled stretch of landscape turns into the painted one, in world units. */
 const BLEND = 120;
+/** The flame flickers this often, in ms. A redraw for every screen refresh would only drain batteries. */
+const FLICKER = 90;
 
 export interface Picture {
   camera: Camera;
@@ -114,11 +116,16 @@ export class ScrollRenderer {
   private ready = false;
   private gone = false;
   private clock = 0;
+  private drawnAt = 0;
+  private queued = 0;
+  private flicker: ReturnType<typeof setTimeout> | undefined;
   private readonly still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   private readonly density = Math.min(window.devicePixelRatio, 2);
 
   async mount(host: HTMLElement): Promise<void> {
     await this.app.init({
+      // Drawn only when something changes: see draw().
+      autoStart: false,
       background: "#1d1511",
       antialias: true,
       autoDensity: true,
@@ -154,10 +161,6 @@ export class ScrollRenderer {
       this.glow,
     );
     this.app.stage.addChild(this.world);
-    this.app.ticker.add((ticker) => {
-      this.clock += ticker.deltaMS;
-      this.frame();
-    });
     this.ready = true;
     this.redraw();
   }
@@ -169,6 +172,8 @@ export class ScrollRenderer {
 
   destroy(): void {
     this.gone = true;
+    cancelAnimationFrame(this.queued);
+    clearTimeout(this.flicker);
     if (this.ready) {
       this.ready = false;
       this.app.destroy(true, { children: true });
@@ -193,6 +198,29 @@ export class ScrollRenderer {
     this.drawThreads(picture.threads);
     for (const part of [this.dusk, this.truth, this.hole, this.glow]) {
       part.visible = picture.lit;
+    }
+    this.requestDraw();
+  }
+
+  private requestDraw(): void {
+    if (this.ready && this.queued === 0) {
+      this.queued = requestAnimationFrame((now) => this.draw(now));
+    }
+  }
+
+  /** One frame. Asks for the next only while something is still moving. */
+  private draw(now: number): void {
+    this.queued = 0;
+    clearTimeout(this.flicker);
+    const passed = Math.min(100, now - this.drawnAt);
+    this.drawnAt = now;
+    this.clock += passed;
+    const appearing = this.frame(passed);
+    this.app.render();
+    if (appearing) {
+      this.requestDraw();
+    } else if (this.picture?.lit && !this.still) {
+      this.flicker = setTimeout(() => this.requestDraw(), FLICKER);
     }
   }
 
@@ -340,6 +368,7 @@ export class ScrollRenderer {
       if (!sprite.destroyed) {
         sprite.texture = drawn;
         sprite.scale.set((FIGURE_FRAME.width / drawn.width) * FIGURE_SCALE);
+        this.requestDraw();
       }
     });
     return sprite;
@@ -370,19 +399,21 @@ export class ScrollRenderer {
     }
   }
 
-  /** What moves on its own: the flame, the shadows, and figures that are just appearing. */
-  private frame(): void {
+  /** What moves on its own: the flame, the shadows, and figures that are just appearing. True while any still are. */
+  private frame(passed: number): boolean {
     const picture = this.picture;
     if (!picture) {
-      return;
+      return false;
     }
+    let appearing = false;
     for (const [key, sprite] of this.sprites) {
       if (key.startsWith("surface") && sprite.alpha < 1 && sprite.texture !== Texture.EMPTY) {
-        sprite.alpha = Math.min(1, sprite.alpha + this.app.ticker.deltaMS / 900);
+        sprite.alpha = Math.min(1, sprite.alpha + passed / 900);
+        appearing ||= sprite.alpha < 1;
       }
     }
     if (!picture.lit) {
-      return;
+      return appearing;
     }
     const flicker = this.still ? 1 : 1 + Math.sin(this.clock / 190) * 0.006 + Math.sin(this.clock / 71) * 0.004;
     const { lamp } = picture;
@@ -402,5 +433,6 @@ export class ScrollRenderer {
         shade.skew.x = away * down * 1.05;
       }
     }
+    return appearing;
   }
 }
