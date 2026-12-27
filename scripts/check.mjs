@@ -16,6 +16,7 @@ const CHECKS = [
   "lint:wording",
   "lint:mermaid",
   "lint:story",
+  "playtest",
   "test:coverage",
 ];
 

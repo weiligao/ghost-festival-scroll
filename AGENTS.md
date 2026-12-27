@@ -19,6 +19,7 @@ Read "What this game should be" at the top of `docs/outline.md` before changing 
 | Wording | `npm run lint:wording` (American English spellings) |
 | Mermaid diagrams | `npm run lint:mermaid` |
 | Story logic | `npm run lint:story` (every answer has its sources, nobody is in two places at once, references exist) |
+| Automated playtest | `npm run playtest` (solves the section from its clues with the game's own rules; shows shortcuts, clues that can't be missed, and how far guessing gets) |
 | Type check | `npm run typecheck` |
 | Tests | `npm test` (one file: `npx vitest run path/to/file.test.ts`) |
 | Tests with coverage | `npm run test:coverage` (fails below the floors for `src/lib` in `vitest.config.ts`) |
@@ -39,7 +40,7 @@ Layers, enforced by `npm run lint:architecture`:
 
 ## Rules
 
-- **The story file and the playtest document change together:** after editing `src/content/section1.json`, run `npm run lint:story` and `npm run build:playtest`.
+- **The story file and the playtest document change together:** after editing `src/content/section1.json`, run `npm run lint:story` and `npm run build:playtest`. When a clue says something else than before, update `scripts/playtest/evidence1.mjs` too: it records what each clue tells a player, and `npm run playtest` is only as good as that file.
 - **Never give an answer away.** No picture, label, screen-reader text or message may say more than a bystander could tell. A scene never says which of its marks is wrong. The figure who pushes in T18 has no recognizable feature, and that moment stays out of its owner's thread until the death is solved.
 - **Two views, one truth:** the painting may hide something (a brand, a body, a crack in the dyke), but a person's build, headgear and clothes are the same in both, because that is how a player recognizes them.
 - **No figure looks out of the picture,** and there are no jump scares.

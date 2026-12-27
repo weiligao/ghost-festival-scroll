@@ -57,6 +57,9 @@ jobs:
       - name: Story (clues, alibis, every answer provable)
         run: npm run lint:story
 
+      - name: Automated playtest (solvable without guessing)
+        run: npm run playtest
+
       - name: Type check
         run: npm run typecheck
 
