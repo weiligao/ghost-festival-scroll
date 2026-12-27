@@ -1,0 +1,67 @@
+{
+  "name": "ghost-festival-scroll",
+  "version": "0.0.0",
+  "private": true,
+  "engines": {
+    "node": "26.x"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "check": "node scripts/check.mjs",
+    "lint": "eslint",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "test:e2e": "playwright test",
+    "lint:architecture": "depcruise src --config .dependency-cruiser.cjs",
+    "lint:unused": "knip --no-progress",
+    "lint:md": "markdownlint-cli2",
+    "lint:paths": "node scripts/check-doc-paths.mjs",
+    "lint:wording": "node scripts/check-wording.mjs",
+    "lint:mermaid": "node scripts/check-mermaid.mjs",
+    "lint:story": "node scripts/check-story.mjs",
+    "build:playtest": "node scripts/build-playtest.mjs"
+  },
+  "dependencies": {
+    "@fontsource/alegreya": "^6.0.0",
+    "@fontsource/kalam": "^6.0.0",
+    "next": "^16.5.1",
+    "pixi.js": "^8.24.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zustand": "^5.1.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.0",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitest/coverage-v8": "^5.1.2",
+    "dependency-cruiser": "^18.9.1",
+    "eslint": "^10.17.0",
+    "eslint-config-next": "^16.5.1",
+    "jsdom": "^31.3.0",
+    "knip": "^6.55.0",
+    "lefthook": "^2.3.2",
+    "markdownlint-cli2": "^0.24.2",
+    "mermaid": "^12.4.1",
+    "prettier": "3.10.2",
+    "tailwindcss": "^4",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "micromark-extension-math": {
+      "katex": "^0.18.2"
+    }
+  },
+  "allowScripts": {
+    "lefthook@2.3.3": true
+  }
+}
