@@ -24,6 +24,7 @@
     "lint:wording": "node scripts/check-wording.mjs",
     "lint:mermaid": "node scripts/check-mermaid.mjs",
     "lint:story": "node scripts/check-story.mjs",
+    "playtest": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/playtest.mjs",
     "build:playtest": "node scripts/build-playtest.mjs"
   },
   "dependencies": {

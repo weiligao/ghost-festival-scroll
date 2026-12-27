@@ -21,6 +21,7 @@ It runs every check but the build and the browser tests, without stopping at a f
 |---|---|
 | Page, canvas, panels, config | `npm run test:e2e` (builds the game itself; first time: `npx playwright install chromium`) |
 | `src/content/section1.json` | `npm run build:playtest`, and commit the document with the story |
+| What a clue says | Update `scripts/playtest/evidence1.mjs`, and compare the report of `npm run playtest` before and after |
 | Clues, labels or names | Ask whether the change gives an answer away, or takes away one of only two sources |
 | Figures, staging or art | Look at both views of the place, with the horn lit and out |
 | The shape of the save | Raise its version, migrate the old one, and test loading an old save |

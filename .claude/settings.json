@@ -27,6 +27,7 @@
       "Bash(npm run lint:mermaid)",
       "Bash(npm run lint:wording)",
       "Bash(npm run lint:story)",
+      "Bash(npm run playtest)",
       "Bash(npm run build:playtest)",
       "Bash(npm run format)",
       "Bash(npm run test:coverage)",

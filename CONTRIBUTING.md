@@ -21,7 +21,7 @@ Before opening a PR, run `npm run check`, `npm run build` and `npm run test:e2e`
 
 1. Read "What this game should be" in `docs/outline.md`.
 2. Edit `src/content/section1.json`. Every answer needs at least two sources, and nothing may state an answer outright.
-3. Run `npm run lint:story`, then `npm run build:playtest`.
+3. If a clue now says something else, update `scripts/playtest/evidence1.mjs`. Run `npm run lint:story` and `npm run playtest`, then `npm run build:playtest`.
 4. If a figure was added or moved, update `src/content/staging1.ts` and look at both views.
 
 ## Pull requests
