@@ -162,13 +162,13 @@ Overheard: “Geng? The one they have all run down to the sluice after?”
 Overheard: “Four for the sergeant, same as every morning, and one for me. Mine I’ll eat here.”
 
 **T41** (x 27). *tiny and quick; a large paper flower in her hair; bright quilted jacket; a red packet and an oil-paper umbrella.* On the stall bench with a bowl of tea, shoes clean, talking.  
-Overheard: “Carried me dry over the whole slough, Auntie Ma, branded cheek and all. I’d half a mind to find him a wife.”
+Overheard: “Carried me dry over the whole slough with the drum going, Auntie Ma, branded cheek and all. I’d half a mind to find him a wife.”
 
 ### The Dragon King’s shrine (x 32–45)
 The paint is peeling. Someone has been sleeping in the doorway. Beside the shrine a patch of the dyke face has been pulled open by hand: inside is bundled reed and wet sand.
 
 **T47** (x 34). *small and bent; gray hair in a bun with a bone pin; indigo jacket, one sleeve patched with red cloth; a covered basket.* Stopped on the road below the shrine with the covered basket, head bowed to the Dragon King.  
-Overheard: “There’s the drum, and Zhong with nothing in him since last night.”
+Overheard: “There’s the drum, and Zhong with nothing in him since last night. And that monk only now rolling up his quilt.”
 
 **T09** (x 37). *tall, straight-backed; shaven head; patched gray robe; an alms bowl and a quilt roll.* Lying in the shrine doorway under a quilt with his eyes open. His sleeve has ridden up: on the right forearm is a tattoo of characters in a square, the kind an army puts on a recruit.  
 Overheard: nothing.
@@ -191,7 +191,7 @@ Beside the hut there is no stone. There are reed bundles and baskets of river sa
 **T10** (x 48). *narrow, stooped; soft black cap; long gray gown with an ink-stained cuff; a tally board, a brush behind his ear.* At the tally-hut window, leaning out, brush stopped in the air. He is looking east along the crown toward the shrine.  
 Overheard: “Who is he showing that to?”
 
-**T46** (x 49). *narrow, stooped; soft black cap; long gray gown with an ink-stained cuff; a tally board, a brush behind his ear.* At the tally-hut desk with both hands flat on the board, holding the slips down.  
+**T46** (x 49). *narrow, stooped; soft black cap; long gray gown with an ink-stained cuff; a tally board, a brush behind his ear.* At the tally-hut desk with both hands flat on the board, holding the slips down. Outside the window behind him, a man with a writing box has stopped on the crown.  
 Overheard: “There it goes. Every morning the ink jumps.”
 
 **T04** (x 50). *narrow, stooped; soft black cap; long gray gown with an ink-stained cuff; a tally board, a brush behind his ear.* Writing at the tally-hut desk. The slip under his brush reads: stone, forty blocks. Through the window behind him are the stacked reed bundles and sand baskets.  
@@ -203,8 +203,8 @@ Overheard: “The mason. At the shrine, with a man carrying a writing case. If t
 **T13** (x 54). *heavy-set; garrison cap with a red tassel; dark belted garrison jacket; a short sword.* The man in the red-tasseled cap, listening, jaw set. He is looking west toward the sluice.  
 Overheard: “At the shrine. I see. Go back to your tally, Clerk.”
 
-**M5** (x 57). *slight; scholar’s cap; long plain robe, dusty from travel; a writing box on a strap and a scroll case.* The man with the writing box on the crown, a good way short of the sluice, stopped with his head turned back toward the town.  
-Overheard: “The morning drum. It has not changed.”
+**M5** (x 57). *slight; scholar’s cap; long plain robe, dusty from travel; a writing box on a strap and a scroll case.* The man with the writing box, stopped on the crown a good way short of the sluice, looking back over his shoulder at the tally hut.  
+Overheard: “The morning drum. It has not changed. Nor have clerks: he holds his papers down as if it were a storm.”
 
 **T15** (x 60). *heavy-set; garrison cap with a red tassel; dark belted garrison jacket; a short sword.* The man in the red-tasseled cap walking west along the crown, alone, not hurrying.  
 Overheard: nothing.
@@ -521,7 +521,7 @@ Every entry not listed is true.
 | Answer | From | Reasoning |
 |---|---|---|
 | X1.time | T20, T23, T25, D3.drum | The fisherman hears the fall while the drum is still sounding. The drum marks the start of the hour of the Dragon. The first basket of buns comes up at the drum, and the matchmaker hears the drum from the convict’s back. These moments are all the same moment. |
-| X1.responsible | T18, T20, T46, T23, T22, T25, T24, T19, T21, T26, T47, M5, T15, D4.lei, D3.leave | The figure who pushes cannot be made out at all. Two men had a reason: the clerk, who was warned and saw the mason with the stranger, and the sergeant, whom he told. And everyone on the works knows the post is empty at the drum, because the sentry fetches the sergeant’s buns then every morning. But the fall happens while the drum is sounding, and at the drum everyone else has a place: the clerk at his desk holding his slips down, the sentry and the bun seller at the stall, the convict in the slough with the matchmaker on his back, the foreman below at the gate looking up, the fisherman on his raft, the boy in the meadow, the monk in the shrine doorway, the widow on the road by the shrine, the painter short of the sluice. The corporal is on leave. One person in the section has no place at the drum: the sergeant, last seen walking west along the crown. |
+| X1.responsible | T18, T20, T46, T23, T22, T25, T24, T19, T21, T26, T47, M5, T15, D4.lei, D3.leave, T41, T34 | The figure who pushes cannot be made out at all. Two men had a reason: the clerk, who was warned and saw the mason with the stranger, and the sergeant, whom he told. And everyone on the works knows the post is empty at the drum, because the sentry fetches the sergeant’s buns then every morning. But the fall happens while the drum is sounding, and at the drum everyone else has a place: the clerk at his desk holding his slips down, the sentry and the bun seller at the stall, the convict in the slough with the matchmaker on his back, the foreman below at the gate looking up, the fisherman on his raft, the boy in the meadow, the monk in the shrine doorway, the widow on the road by the shrine, the painter short of the sluice. The corporal is on leave. One person in the section has no place at the drum: the sergeant, last seen walking west along the crown. The alibis that matter most can each be had a second way: the painter and the clerk are seen by each other, the widow sees the monk, the matchmaker tells the bun seller about the drum, and the buns the sentry brings back had only just come up. |
 | X1.verdict | T18, T21, D4.lei, D3.post | The boy saw a shove, and the man who pushed said “You talk to nobody”. He chose the one moment of the morning when the post is known to be empty. It was meant. |
 | X1.ledBy | T08, T10, T12, D6.a | The clerk had been warned about a man from the Censorate and told to see that the sergeant understood. He saw the mason show the dyke’s filling to a stranger, and told the sergeant. That telling gave the sergeant his reason. |
 | X1.official | D2.cao, T20, T02, T24 | The tally says the hour of the Rabbit. The fall was at the drum, which begins the Dragon. At first light the convict was alone at the slough with no witness; at the true time he had one. The hour was chosen to fit him. |

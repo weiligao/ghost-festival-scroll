@@ -831,7 +831,7 @@
       "zone": "stall",
       "x": 27,
       "seen": "On the stall bench with a bowl of tea, shoes clean, talking.",
-      "heard": "Carried me dry over the whole slough, Auntie Ma, branded cheek and all. I’d half a mind to find him a wife."
+      "heard": "Carried me dry over the whole slough with the drum going, Auntie Ma, branded cheek and all. I’d half a mind to find him a wife."
     },
     {
       "id": "T42",
@@ -884,7 +884,7 @@
       "slot": 5,
       "zone": "crown",
       "x": 49,
-      "seen": "At the tally-hut desk with both hands flat on the board, holding the slips down.",
+      "seen": "At the tally-hut desk with both hands flat on the board, holding the slips down. Outside the window behind him, a man with a writing box has stopped on the crown.",
       "heard": "There it goes. Every morning the ink jumps."
     },
     {
@@ -894,7 +894,7 @@
       "zone": "shrine",
       "x": 34,
       "seen": "Stopped on the road below the shrine with the covered basket, head bowed to the Dragon King.",
-      "heard": "There’s the drum, and Zhong with nothing in him since last night."
+      "heard": "There’s the drum, and Zhong with nothing in him since last night. And that monk only now rolling up his quilt."
     },
     {
       "id": "M5",
@@ -902,8 +902,8 @@
       "slot": 5,
       "zone": "crown",
       "x": 57,
-      "seen": "The man with the writing box on the crown, a good way short of the sluice, stopped with his head turned back toward the town.",
-      "heard": "The morning drum. It has not changed."
+      "seen": "The man with the writing box, stopped on the crown a good way short of the sluice, looking back over his shoulder at the tally hut.",
+      "heard": "The morning drum. It has not changed. Nor have clerks: he holds his papers down as if it were a storm."
     }
   ],
   "documents": [
@@ -1304,9 +1304,11 @@
         "M5",
         "T15",
         "D4.lei",
-        "D3.leave"
+        "D3.leave",
+        "T41",
+        "T34"
       ],
-      "reasoning": "The figure who pushes cannot be made out at all. Two men had a reason: the clerk, who was warned and saw the mason with the stranger, and the sergeant, whom he told. And everyone on the works knows the post is empty at the drum, because the sentry fetches the sergeant’s buns then every morning. But the fall happens while the drum is sounding, and at the drum everyone else has a place: the clerk at his desk holding his slips down, the sentry and the bun seller at the stall, the convict in the slough with the matchmaker on his back, the foreman below at the gate looking up, the fisherman on his raft, the boy in the meadow, the monk in the shrine doorway, the widow on the road by the shrine, the painter short of the sluice. The corporal is on leave. One person in the section has no place at the drum: the sergeant, last seen walking west along the crown."
+      "reasoning": "The figure who pushes cannot be made out at all. Two men had a reason: the clerk, who was warned and saw the mason with the stranger, and the sergeant, whom he told. And everyone on the works knows the post is empty at the drum, because the sentry fetches the sergeant’s buns then every morning. But the fall happens while the drum is sounding, and at the drum everyone else has a place: the clerk at his desk holding his slips down, the sentry and the bun seller at the stall, the convict in the slough with the matchmaker on his back, the foreman below at the gate looking up, the fisherman on his raft, the boy in the meadow, the monk in the shrine doorway, the widow on the road by the shrine, the painter short of the sluice. The corporal is on leave. One person in the section has no place at the drum: the sergeant, last seen walking west along the crown. The alibis that matter most can each be had a second way: the painter and the clerk are seen by each other, the widow sees the monk, the matchmaker tells the bun seller about the drum, and the buns the sentry brings back had only just come up."
     },
     {
       "target": "X1.verdict",

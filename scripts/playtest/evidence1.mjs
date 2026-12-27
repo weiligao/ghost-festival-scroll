@@ -93,16 +93,23 @@ export const CULPRIT = {
     "dou-wu": [],
   },
   cleared: [
-    { who: ["P_fang"], from: ["T46"], atDrum: true },
+    { who: ["P_fang", "P_painter"], from: ["T46"], atDrum: true },
+    { who: ["P_fang", "P_painter"], from: ["M5"], atDrum: true },
     { who: ["P_niu"], from: ["T22", "T23"], atDrum: true },
     { who: ["P_niu"], from: ["T22", "D4.lei"], atDrum: true },
+    // The bun seller tells "soldier" to sit at the drum; the slate says which soldier comes.
+    { who: ["P_niu"], from: ["T23", "D4.lei"], atDrum: true },
+    // The buns he carries back "had only just come up", and none do before the drum.
+    { who: ["P_niu"], from: ["T34", "T03"], atDrum: true },
+    { who: ["P_niu"], from: ["T34", "T23"], atDrum: true },
     { who: ["P_ma"], from: ["T23"], atDrum: true },
     { who: ["P_geng", "P_hua"], from: ["T25"], atDrum: true },
+    { who: ["P_geng", "P_hua"], from: ["T41"], atDrum: true },
     { who: ["P_monk"], from: ["T26"], atDrum: true },
-    { who: ["P_mother"], from: ["T47"], atDrum: true },
-    { who: ["P_painter"], from: ["M5"], atDrum: true },
+    { who: ["P_mother", "P_monk"], from: ["T47"], atDrum: true },
     { who: ["P_zhong"], from: ["T19"] },
     { who: ["P_pu"], from: ["T20"] },
+    { who: ["P_pu"], from: ["T21"] },
     { who: ["P_boy"], from: ["T21"] },
     // "The other man's chest": whoever pushes is a grown man.
     { who: ["P_ma", "P_hua", "P_mother", "P_boy"], from: ["T18"] },
